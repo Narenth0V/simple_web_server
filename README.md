@@ -1,6 +1,6 @@
 # EX01 Developing a Simple Webserver
 
-# Date:
+# Date:21/10/2026
 # AIM:
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
 
@@ -70,5 +70,6 @@ print("Server running at http://127.0.0.1:8000")
 server.serve_forever()
 ```
 # OUTPUT:
+![alt text](<Screenshot 2026-12-01 141115.png>)
 # RESULT:
 The program for implementing simple webserver is executed successfully.
