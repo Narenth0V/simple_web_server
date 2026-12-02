@@ -2,7 +2,7 @@
 
 # Date:21/10/2026
 # AIM:
-To develop a simple webserver to serve html pages and display the configuration details of laptop.
+To develop a simple webserver to List My Favourite Game.
 
 # DESIGN STEPS:
 ## Step 1:
