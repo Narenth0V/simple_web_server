@@ -71,5 +71,6 @@ server.serve_forever()
 ```
 # OUTPUT:
 ![alt text](<Screenshot 2026-12-01 141115.png>)
+![alt text](<Screenshot 2026-12-02 092219.png>)
 # RESULT:
 The program for implementing simple webserver is executed successfully.
